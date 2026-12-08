@@ -1,159 +1,57 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Invocação do Mal</title>
+    <title>OiTube</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<style>
-    body{ 
-         height: 100%;
-         background-color: #000000;
-         color: whitesmoke;
-         box-sizing:  border-box;
-         border: solid #f15a46 10px;
-         border-style: double;
-         border-radius: 10px;
-    }
-       
-    
-    img{
-        display: block;
-        margin: 0 auto;
-        width: 600px;
-        color: #ff9393;
-    }    
-    h1{
-        text-align: center;
-        color: #fe9b9b;
-        font-size: 67px;
-        font-style: oblique;
-    }  
-    h2{
-        text-align: center;
-        color: #ff9393;
-        font-size: 45px;
-        font-style: italic;
-    } 
-    p{
-        font-size: 25px;
-    }
+ <body>
 
-    ul{
-        font-size: 25px;
-        font-style: oblique;
-        color: #ff9393;
-    }
-    table{
-        border-width:30%;
-        background-color: #f15a46
-        color(srgb rgb(248, 159, 159) rgb(255, 116, 116) rgb(211, 68, 68));
-    }
+    <header>
+        <h1>OiTube</h1>
+        <input type="text" placeholder="Pesquisar vídeos...">
+    </header>
 
-    footer{
-        background-color: #000000;
-        text-align: center;
-        padding: 20px;
-        color: #858484;
-        margin-top: 23px;
-    }
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Jogos</a>
+        <a href="#">Esportes</a>
+    </nav>
+
+    <main>
+        <h2>Vídeos recomendados</h2>
+
+        <section class="videos">
+
+            <div class="video">
+                <video controls>
+                    <source src="video1.mp4" type="video/mp4">
+                </video>
+                <h3>Meu primeiro vídeo</h3>
+                <p>Publicado recentemente</p>
+            </div>
+
+            <div class="video">
+                <video controls>
+                    <source src="video2.mp4" type="video/mp4">
+                </video>
+                <h3>Aprendendo programação</h3>
+                <p>Publicado recentemente</p>
+            </div>
+
+            <div class="video">
+                <video controls>
+                    <source src="video3.mp4" type="video/mp4">
+                </video>
+                <h3>Vídeo de apresentação</h3>
+                <p>Publicado recentemente</p>
+            </div>
+
+        </section>
+    </main>
 
 
-</style>
-<body>
-    <h1>Invocação do Mal</h1>
-
-    <img src="https://cinemacao.com/wp-content/uploads/2014/07/inv8-1130x590.jpg" alt c="imagem do primeiro filme da franquia"  >
-   
- <h2> O universo de Invocação do Mal</h2>
-    <p style="color: #ff9393;"> <strong>Invocação do Mal é uma franquia de filmes de terror que começou em 2013,
-      dirigida por James Wan. A história acompanha principalmente Ed e Lorraine
-      Warren, um casal conhecido por investigar casos envolvendo supostos
-      fenômenos sobrenaturais.</strong></p>
-
-    <p style="color: #ff9393;"><strong>Os filmes são inspirados em casos que foram apresentados como experiências
-     reais, incluindo histórias envolvendo a família Perron, o caso de Enfield
-     e o caso de Arne Johnson. Porém, os acontecimentos dos filmes não devem
-     ser considerados uma reprodução exata dos fatos, pois existem mudanças e
-      elementos de ficção.</strong></p>
-
-    <h2>Ed e Lorraine Warren</h2>
-
-    <p style="color: #ff9393;"><strong>Ed e Lorraine Warren ficaram conhecidos nos Estados Unidos por investigar
-     relatos de assombrações e outros fenômenos sobrenaturais. Lorraine dizia
-     possuir habilidades de percepção extrassensorial, enquanto Ed se
-     apresentava como demonologista. Os dois ficaram famosos por casos que
-     posteriormente inspiraram livros e filmes.</strong></p>
-
-
- <h2>Saiba mais</h2> 
- <p> Para saber mais sobre a franquia, acesse o <a href="https://www.imdb.com/pt/title/tt1457767/" target="_blank">IMDb</a></p>
-
- <h2>Filmes da franquia</h2>
-  <ul> 
-    <li>Invocação do Mal</li> 
-    <li>Invocação do Mal 2</li> 
-    <li>Invocação do Mal 3: A Ordem do Demônio</li> 
-    <li>Invocação do Mal 4: O Último Rito </li> 
- </ul>
-
- <h2>Informações sobre os filmes</h2>
-  <table border="1" width="30%"
-  cellpadding="10"
-  cellspacing="5"> 
-    <tr> 
-        <th>Filme</th> 
-        <th>Ano</th> 
-        <th>Diretor</th> 
-    </tr> 
-    <tr>
-         <td>Invocação do Mal</td> 
-         <td>2013</td> 
-         <td>James Wan</td>
-     </tr> 
-    <tr> 
-        <td>Invocação do Mal 2</td> 
-        <td>2016</td> 
-        <td>James Wan</td> 
-    </tr> 
-    <tr>
-         <td>Invocação do Mal 3</td> 
-         <td>2021</td> 
-         <td>Michael Chaves</td> 
-     </tr>
-     <tr> 
-        <td>Invocação do Mal 4: O Último Rito</td> 
-        <td>2025</td> 
-        <td>Michael Chaves</td>
-    </tr>
-
-  </table>
-
-  <h2>Formulário de contato</h2> 
-  <form action="enviado.html" method="get">
-    <label for="nome">Nome:</label> 
-    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required> 
-    <br><br> 
-    <label for="email">E-mail:</label> 
-    <input type="email" id="email" name="email" placeholder="Digite seu E-mail" required> 
-    <br><br>
-    <label for="mensagem">Mensagem:</label>
-    <textarea name="mensagem" id="mensagem" placeholder="Digite sua mensagem"></textarea>
-    <button type="submit">Enviar</button> 
-  </form>
-
-  <footer>
-
-    <p>
-        Site criado por Talita e Rosana|Batalha 
-    </p>
-
-    <p>
-        Tema:Invocação do Mal
-    </p>
-  </footer>
-
-</body>
-
-
+ </body>
 </html>
