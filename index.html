@@ -1,58 +1,184 @@
 
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OiTube</title>
+    <title>Oitube - Vídeos</title>
     <link rel="stylesheet" href="style.css">
 </head>
- <body>
 
-    <header>
-        <h1>OiTube</h1>
-        <input type="text" placeholder="Pesquisar vídeos...">
+<body>
+
+    <header class="topbar">
+        <div class="logo">
+            <span class="play-icon">▶</span>
+            PLAY<span>ZONE</span>
+        </div>
+
+        <div class="search">
+            <input type="text" placeholder="Pesquisar vídeos...">
+            <button>⌕</button>
+        </div>
+
+        <div class="profile">P</div>
     </header>
 
-    <nav>
-        <a href="#">Início</a>
-        <a href="#">Jogos</a>
-        <a href="#">Esportes</a>
-    </nav>
+    <aside class="sidebar">
+        <a href="#">🏠 Início</a>
+        <a href="#">⚡ Shorts</a>
+        <a href="#">📺 Inscrições</a>
 
-    <main>
-        <h2>Vídeos recomendados</h2>
+        <div class="line"></div>
 
-        <section class="videos">
+        <h4>SUA BIBLIOTECA</h4>
+        <a href="#">🕘 Histórico</a>
+        <a href="#">❤️ Favoritos</a>
+        <a href="#">🎬 Seus vídeos</a>
+        <a href="#">⬇ Downloads</a>
 
-            <div class="video">
-                
-              <a href="https://youtu.be/a5rNGTFe8iQ?si=kbtfr6Wx6Bi6_qC4"></a>
-             <img src="https://i.ytimg.com/vi/a5rNGTFe8iQ/maxresdefault.jpg" alt="">
+        <div class="line"></div>
+
+        <h4>EXPLORE</h4>
+        <a href="#">🎮 Games</a>
+        <a href="#">🎵 Música</a>
+        <a href="#">🏆 Esportes</a>
+    </aside>
+
+    <main class="content">
+
+        <nav class="categories">
+            <a class="active" href="#">Todos</a>
+            <a href="#">Música</a>
+            <a href="#">Games</a>
+            <a href="#">Tecnologia</a>
+            <a href="#">Entretenimento</a>
+            <a href="#">Ao vivo</a>
+        </nav>
+
+        <section class="video-grid">
+
             
-             <h3>Meu primeiro vídeo</h3>
-                <p>Publicado recentemente</p>
-            </div>
+            <article class="video-card">
+                <div class="video">
+                    <iframe
+                        src="https://youtu.be/Xe4ypccjC5Y?si=f_BZI5nb6U84pRjt"
+                        title="Vídeo 1"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <div class="channel-icon">P</div>
+                    <div>
+                        <h3>Desejo da tua vida</h3>
+                        <p>Meu Canal Oficial</p>
+                        <p>10 mil visualizações • há 2 dias</p>
+                    </div>
+                </div>
+            </article>
 
-            <div class="video">
-                <video controls>
-                    <source src="video2.mp4" type="video/mp4">
-                </video>
-                <h3>Aprendendo programação</h3>
-                <p>Publicado recentemente</p>
-            </div>
+           
+            <article class="video-card">
+                <div class="video">
+                    <iframe
+                        src="https://youtu.be/wZaotY2V3gY?si=qcIN16FWiD0ti-k-"
+                        title="Vídeo 2"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <div class="channel-icon">P</div>
+                    <div>
+                        <h3>Amor</h3>
+                        <p>Meu Canal Oficial</p>
+                        <p>5 mil visualizações • há 3 dias</p>
+                    </div>
+                </div>
+            </article>
 
-            <div class="video">
-                <video controls>
-                    <source src="video3.mp4" type="video/mp4">
-                </video>
-                <h3>Vídeo de apresentação</h3>
-                <p>Publicado recentemente</p>
-            </div>
+            
+            <article class="video-card">
+                <div class="video">
+                    <iframe
+                        src="https://youtu.be/SousDVMKHLc?si=BUa-4XBaTjWoC4Tl"
+                        title="Vídeo 3"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <div class="channel-icon">P</div>
+                    <div>
+                        <h3>BEA</h3>
+                        <p>Meu Canal Oficial</p>
+                        <p>8 mil visualizações • há 1 semana</p>
+                    </div>
+                </div>
+            </article>
+
+           
+            <article class="video-card">
+                <div class="video">
+                    <iframe
+                        src="https://youtu.be/8wmEMrPIBJE?si=GWE1TELgmcFw6WEX"
+                        title="Vídeo 4"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <div class="channel-icon">P</div>
+                    <div>
+                        <h3>lian</h3>
+                        <p>Meu Canal Oficial</p>
+                        <p>2 mil visualizações • há 1 semana</p>
+                    </div>
+                </div>
+            </article>
+
+            
+            <article class="video-card">
+                <div class="video">
+                    <iframe
+                        src="https://youtu.be/xi4oGTH1s-Y?si=wRD7AZcVZ26EiUIM"
+                        title="Vídeo 5"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <div class="channel-icon">P</div>
+                    <div>
+                        <h3>mel e açucar</h3>
+                        <p>Meu Canal Oficial</p>
+                        <p>15 mil visualizações • há 2 semanas</p>
+                    </div>
+                </div>
+            </article>
+
+            
+            <article class="video-card">
+                <div class="video">
+                    <iframe
+                        src="https://youtu.be/gbLW4Rd4Cx8?si=TNofYG9W5gpJ18yW"
+                        title="so os massa"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <div class="channel-icon">P</div>
+                    <div>
+                        <h3>Desejo da tua vida</h3>
+                        <p>Meu Canal Oficial</p>
+                        <p>20 mil visualizações • há 1 mês</p>
+                    </div>
+                </div>
+            </article>
 
         </section>
+
+        <footer>
+            oitube - lite
+        </footer>
+
     </main>
 
-
- </body>
+</body>
 </html>
